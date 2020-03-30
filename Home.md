@@ -1,6 +1,38 @@
 Validation experiments:
 
-| NGS data | Published consensus | Differences |
-|-----------|----------------------|-------------|
-| SRR11140746  | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |
-
+| Run | Assay Type | Release Date | Published consensus | Differences |
+|-----|------------|--------------|---------------------|-------------|
+| SRR11177792 | RNA-Seq | 2020-02-25 |  |  |
+| SRR10903401 | RNA-Seq | 2020-01-18 |  |  |
+| SRR10903402 | RNA-Seq | 2020-01-18 |  |  |
+| SRR10971381 | RNA-Seq | 2020-01-27 |  |  |
+| SRR11241254 | RNA-Seq | 2020-03-04 |  |  |
+| SRR11241255 | RNA-Seq | 2020-03-04 |  |  |
+| SRR11247075 | RNA-Seq | 2020-03-05 |  |  |
+| SRR11247076 | RNA-Seq | 2020-03-05 |  |  |
+| SRR11247077 | RNA-Seq | 2020-03-05 |  |  |
+| SRR11247078 | RNA-Seq | 2020-03-05 |  |  |
+| SRR11278090 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11278091 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11278092 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11278164 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11278165 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11278166 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11278167 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11278168 | RNA-Seq | 2020-03-09 |  |  |
+| SRR11140744 | WGS | 2020-02-21 |  |  |
+| SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |
+| SRR11140748 | WGS | 2020-02-21 |  |  |
+| SRR11140750 | WGS | 2020-02-21 |  |  |
+| SRR11092057 | RNA-Seq | 2020-02-15 |  |  |
+| SRR11092058 | RNA-Seq | 2020-02-15 |  |  |
+| SRR11092064 | RNA-Seq | 2020-02-15 |  |  |
+| SRR11085733 | RNA-Seq | 2020-02-13 |  |  |
+| SRR11085736 | RNA-Seq | 2020-02-13 |  |  |
+| SRR11085737 | RNA-Seq | 2020-02-13 |  |  |
+| SRR11085738 | RNA-Seq | 2020-02-13 |  |  |
+| SRR11085740 | RNA-Seq | 2020-02-13 |  |  |
+| SRR11085741 | RNA-Seq | 2020-02-13 |  |  |
+| SRR11085797 | RNA-Seq | 2020-02-13 |  |  |
+| SRR11314339 | RNA-Seq | 2020-03-17 |  |  |
+| SRR11092056 | RNA-Seq | 2020-02-15 |  |  |
