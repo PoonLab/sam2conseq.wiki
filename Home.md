@@ -34,5 +34,5 @@ Validation experiments:
 | SRR11085740 | RNA-Seq | 2020-02-13 |  |  |
 | SRR11085741 | RNA-Seq | 2020-02-13 |  |  |
 | SRR11085797 | RNA-Seq | 2020-02-13 |  |  |
-| SRR11314339 | RNA-Seq | 2020-03-17 |  |  |
+| SRR11314339 | RNA-Seq | 2020-03-17 | [MT192765](https://www.ncbi.nlm.nih.gov/nuccore/MT192765.1) |  |
 | SRR11092056 | RNA-Seq | 2020-02-15 | [MN996530](https://www.ncbi.nlm.nih.gov/nuccore/MN996530.1) |  |
