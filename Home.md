@@ -24,7 +24,7 @@ Validation experiments:
 | SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |
 | SRR11140748 | WGS | 2020-02-21 |  |  |
 | SRR11140750 | WGS | 2020-02-21 |  |  |
-| SRR11092057 | RNA-Seq | 2020-02-15 |  |  |
+| SRR11092057 | RNA-Seq | 2020-02-15 | [MN996528.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996528.1) |  |
 | SRR11092058 | RNA-Seq | 2020-02-15 |  |  |
 | SRR11092064 | RNA-Seq | 2020-02-15 |  |  |
 | SRR11085733 | RNA-Seq | 2020-02-13 | [MN611525](https://www.ncbi.nlm.nih.gov/nuccore/MN611525) |  |
