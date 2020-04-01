@@ -4,7 +4,7 @@ Validation experiments:
 |-----|------------|--------------|---------------------|-------------|
 | SRR11177792 | RNA-Seq | 2020-02-25 | [MT072688](https://www.ncbi.nlm.nih.gov/nuccore/MT072688) |  |
 | SRR10903401 | RNA-Seq | 2020-01-18 | [MN988669.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988669.1) |  |
-| SRR10903402 | RNA-Seq | 2020-01-18 |  |  |
+| SRR10903402 | RNA-Seq | 2020-01-18 | [MN988668.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988668.1) |  |
 | SRR10971381 | RNA-Seq | 2020-01-27 | [MN908947](https://www.ncbi.nlm.nih.gov/nuccore/MN908947) |  |
 | SRR11241254 | RNA-Seq | 2020-03-04 |  |  |
 | SRR11241255 | RNA-Seq | 2020-03-04 |  |  |
