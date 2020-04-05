@@ -13,17 +13,17 @@ Validation experiments:
 | SRR11247077 | RNA-Seq | 2020-03-05 | [MT163719.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163719.1) |  |
 | SRR11247078 | RNA-Seq | 2020-03-05 | [MT163718.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163718.1) |  |
 | SRR11278090 | RNA-Seq | 2020-03-09 | EPI_ISL_413601 |  |
-| SRR11278091 | RNA-Seq | 2020-03-09 |  |  |
-| SRR11278092 | RNA-Seq | 2020-03-09 |  |  |
-| SRR11278164 | RNA-Seq | 2020-03-09 |  |  |
-| SRR11278165 | RNA-Seq | 2020-03-09 |  |  |
-| SRR11278166 | RNA-Seq | 2020-03-09 |  |  |
-| SRR11278167 | RNA-Seq | 2020-03-09 |  |  |
-| SRR11278168 | RNA-Seq | 2020-03-09 |  |  |
-| SRR11140744 | WGS | 2020-02-21 |  |  |
+| SRR11278091 | RNA-Seq | 2020-03-09 | EPI_ISL_413563 |  |
+| SRR11278092 | RNA-Seq | 2020-03-09 | EPI_ISL_413562 |  |
+| SRR11278164 | RNA-Seq | 2020-03-09 | EPI_ISL_413653 |  |
+| SRR11278165 | RNA-Seq | 2020-03-09 | EPI_ISL_413652 |  |
+| SRR11278166 | RNA-Seq | 2020-03-09 | EPI_ISL_413651 |  |
+| SRR11278167 | RNA-Seq | 2020-03-09 | EPI_ISL_413650 |  |
+| SRR11278168 | RNA-Seq | 2020-03-09 | EPI_ISL_413649 |  |
+| SRR11140744 | WGS | 2020-02-21 | EPI_ISL_408670 |  |
 | SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |
-| SRR11140748 | WGS | 2020-02-21 |  |  |
-| SRR11140750 | WGS | 2020-02-21 |  |  |
+| SRR11140748 | WGS | 2020-02-21 | EPI_ISL_408670 |  |
+| SRR11140750 | WGS | 2020-02-21 | EPI_ISL_408670 |  |
 | SRR11092057 | RNA-Seq | 2020-02-15 | [MN996528.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996528.1) |  |
 | SRR11092058 | RNA-Seq | 2020-02-15 | [MN996527.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996527.1) |  |
 | SRR11092064 | RNA-Seq | 2020-02-15 | [MN996531.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996531.1) |  |
