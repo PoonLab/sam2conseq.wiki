@@ -1,38 +1,38 @@
 Validation experiments:
 
-| Run | Assay Type | Release Date | Published consensus | Differences |
-|-----|------------|--------------|---------------------|-------------|
-| SRR11177792 | RNA-Seq | 2020-02-25 | [MT072688](https://www.ncbi.nlm.nih.gov/nuccore/MT072688) |  |
-| SRR10903401 | RNA-Seq | 2020-01-18 | [MN988669.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988669.1) |  |
-| SRR10903402 | RNA-Seq | 2020-01-18 | [MN988668.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988668.1) |  |
-| SRR10971381 | RNA-Seq | 2020-01-27 | [MN908947](https://www.ncbi.nlm.nih.gov/nuccore/MN908947) |  |
-| SRR11241254 | RNA-Seq | 2020-03-04 | [MT163716.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163716.1) |  |
-| SRR11241255 | RNA-Seq | 2020-03-04 | [MT163717.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163717.1) |  |
-| SRR11247075 | RNA-Seq | 2020-03-05 | [MT163721.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163721.1) |  |
-| SRR11247076 | RNA-Seq | 2020-03-05 | [MT163720.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163720.1) |  |
-| SRR11247077 | RNA-Seq | 2020-03-05 | [MT163719.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163719.1) |  |
-| SRR11247078 | RNA-Seq | 2020-03-05 | [MT163718.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163718.1) |  |
-| SRR11278090 | RNA-Seq | 2020-03-09 | EPI_ISL_413601 |  |
-| SRR11278091 | RNA-Seq | 2020-03-09 | EPI_ISL_413563 |  |
-| SRR11278092 | RNA-Seq | 2020-03-09 | EPI_ISL_413562 |  |
-| SRR11278164 | RNA-Seq | 2020-03-09 | EPI_ISL_413653 |  |
-| SRR11278165 | RNA-Seq | 2020-03-09 | EPI_ISL_413652 |  |
-| SRR11278166 | RNA-Seq | 2020-03-09 | EPI_ISL_413651 |  |
-| SRR11278167 | RNA-Seq | 2020-03-09 | EPI_ISL_413650 |  |
-| SRR11278168 | RNA-Seq | 2020-03-09 | EPI_ISL_413649 |  |
-| SRR11140744 | WGS | 2020-02-21 | EPI_ISL_408670 |  |
-| SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |
-| SRR11140748 | WGS | 2020-02-21 | EPI_ISL_408670 |  |
-| SRR11140750 | WGS | 2020-02-21 | EPI_ISL_408670 |  |
-| SRR11092057 | RNA-Seq | 2020-02-15 | [MN996528.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996528.1) |  |
-| SRR11092058 | RNA-Seq | 2020-02-15 | [MN996527.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996527.1) |  |
-| SRR11092064 | RNA-Seq | 2020-02-15 | [MN996531.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996531.1) |  |
-| SRR11085733 | RNA-Seq | 2020-02-13 | [MN611525](https://www.ncbi.nlm.nih.gov/nuccore/MN611525) |  |
-| SRR11085736 | RNA-Seq | 2020-02-13 | [MN611522](https://www.ncbi.nlm.nih.gov/nuccore/MN611522) |  |
-| SRR11085737 | RNA-Seq | 2020-02-13 | [MN611521](https://www.ncbi.nlm.nih.gov/nuccore/MN611521) |  |
-| SRR11085738 | RNA-Seq | 2020-02-13 | [MN611520](https://www.ncbi.nlm.nih.gov/nuccore/MN611520) |  |
-| SRR11085740 | RNA-Seq | 2020-02-13 | [MN611518](https://www.ncbi.nlm.nih.gov/nuccore/MN611518) |  |
-| SRR11085741 | RNA-Seq | 2020-02-13 | [MN611517](https://www.ncbi.nlm.nih.gov/nuccore/MN611517) |  |
-| SRR11085797 | RNA-Seq | 2020-02-13 | [MN996532.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996532.1) |  |
-| SRR11314339 | RNA-Seq | 2020-03-17 | [MT192765](https://www.ncbi.nlm.nih.gov/nuccore/MT192765.1) |  |
-| SRR11092056 | RNA-Seq | 2020-02-15 | [MN996530](https://www.ncbi.nlm.nih.gov/nuccore/MN996530.1) |  |
+| Run | Assay Type | Release Date | Published consensus | Differences | Acceptable? |
+|-----|------------|--------------|---------------------|-------------|-------------|
+| SRR11177792 | RNA-Seq | 2020-02-25 | [MT072688](https://www.ncbi.nlm.nih.gov/nuccore/MT072688) |  |  |
+| SRR10903401 | RNA-Seq | 2020-01-18 | [MN988669.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988669.1) |  |  |
+| SRR10903402 | RNA-Seq | 2020-01-18 | [MN988668.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988668.1) |  |  |
+| SRR10971381 | RNA-Seq | 2020-01-27 | [MN908947](https://www.ncbi.nlm.nih.gov/nuccore/MN908947) |  |  |
+| SRR11241254 | RNA-Seq | 2020-03-04 | [MT163716.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163716.1) | 3 nt diff, poly-A tail absent (see #7) | Y |
+| SRR11241255 | RNA-Seq | 2020-03-04 | [MT163717.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163717.1) |  |  |
+| SRR11247075 | RNA-Seq | 2020-03-05 | [MT163721.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163721.1) |  |  |
+| SRR11247076 | RNA-Seq | 2020-03-05 | [MT163720.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163720.1) |  |  |
+| SRR11247077 | RNA-Seq | 2020-03-05 | [MT163719.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163719.1) |  |  |
+| SRR11247078 | RNA-Seq | 2020-03-05 | [MT163718.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163718.1) |  |  |
+| SRR11278090 | RNA-Seq | 2020-03-09 | EPI_ISL_413601 |  |  |
+| SRR11278091 | RNA-Seq | 2020-03-09 | EPI_ISL_413563 |  |  |
+| SRR11278092 | RNA-Seq | 2020-03-09 | EPI_ISL_413562 |  |  |
+| SRR11278164 | RNA-Seq | 2020-03-09 | EPI_ISL_413653 |  |  |
+| SRR11278165 | RNA-Seq | 2020-03-09 | EPI_ISL_413652 |  |  |
+| SRR11278166 | RNA-Seq | 2020-03-09 | EPI_ISL_413651 |  |  |
+| SRR11278167 | RNA-Seq | 2020-03-09 | EPI_ISL_413650 |  |  |
+| SRR11278168 | RNA-Seq | 2020-03-09 | EPI_ISL_413649 |  |  |
+| SRR11140744 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
+| SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |  |
+| SRR11140748 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
+| SRR11140750 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
+| SRR11092057 | RNA-Seq | 2020-02-15 | [MN996528.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996528.1) |  |  |
+| SRR11092058 | RNA-Seq | 2020-02-15 | [MN996527.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996527.1) |  |  |
+| SRR11092064 | RNA-Seq | 2020-02-15 | [MN996531.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996531.1) |  |  |
+| SRR11085733 | RNA-Seq | 2020-02-13 | [MN611525](https://www.ncbi.nlm.nih.gov/nuccore/MN611525) |  |  |
+| SRR11085736 | RNA-Seq | 2020-02-13 | [MN611522](https://www.ncbi.nlm.nih.gov/nuccore/MN611522) |  |  |
+| SRR11085737 | RNA-Seq | 2020-02-13 | [MN611521](https://www.ncbi.nlm.nih.gov/nuccore/MN611521) |  |  |
+| SRR11085738 | RNA-Seq | 2020-02-13 | [MN611520](https://www.ncbi.nlm.nih.gov/nuccore/MN611520) |  |  |
+| SRR11085740 | RNA-Seq | 2020-02-13 | [MN611518](https://www.ncbi.nlm.nih.gov/nuccore/MN611518) |  |  |
+| SRR11085741 | RNA-Seq | 2020-02-13 | [MN611517](https://www.ncbi.nlm.nih.gov/nuccore/MN611517) |  |  |
+| SRR11085797 | RNA-Seq | 2020-02-13 | [MN996532.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996532.1) |  |  |
+| SRR11314339 | RNA-Seq | 2020-03-17 | [MT192765](https://www.ncbi.nlm.nih.gov/nuccore/MT192765.1) |  |  |
+| SRR11092056 | RNA-Seq | 2020-02-15 | [MN996530](https://www.ncbi.nlm.nih.gov/nuccore/MN996530.1) |  |  |
