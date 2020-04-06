@@ -6,7 +6,7 @@ Validation experiments:
 | SRR10903401 | RNA-Seq | 2020-01-18 | [MN988669.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988669.1) |  |  |
 | SRR10903402 | RNA-Seq | 2020-01-18 | [MN988668.1](https://www.ncbi.nlm.nih.gov/nuccore/MN988668.1) |  |  |
 | SRR10971381 | RNA-Seq | 2020-01-27 | [MN908947](https://www.ncbi.nlm.nih.gov/nuccore/MN908947) |  |  |
-| SRR11241254 | RNA-Seq | 2020-03-04 | [MT163716.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163716.1) | 3 nt diff, poly-A tail absent (see #7) | Y |
+| SRR11241254 | RNA-Seq | 2020-03-04 | [MT163716.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163716.1) or EPI_ISL_413025 | MT163716: 3 nt diff, poly-A tail absent (see #7) | Y |
 | SRR11241255 | RNA-Seq | 2020-03-04 | [MT163717.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163717.1) |  |  |
 | SRR11247075 | RNA-Seq | 2020-03-05 | [MT163721.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163721.1) |  |  |
 | SRR11247076 | RNA-Seq | 2020-03-05 | [MT163720.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163720.1) |  |  |
