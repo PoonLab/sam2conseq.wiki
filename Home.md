@@ -35,4 +35,4 @@ Validation experiments:
 | SRR11085741 | RNA-Seq | 2020-02-13 | [MN611517](https://www.ncbi.nlm.nih.gov/nuccore/MN611517) | non-human, failure to map |  |
 | SRR11085797 | RNA-Seq | 2020-02-13 | [MN996532.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996532.1) |  |  |
 | SRR11314339 | RNA-Seq | 2020-03-17 | [MT192765](https://www.ncbi.nlm.nih.gov/nuccore/MT192765.1) |  |  |
-| SRR11092056 | RNA-Seq | 2020-02-15 | [MN996530](https://www.ncbi.nlm.nih.gov/nuccore/MN996530.1) |  |  |
+| SRR11092056 | RNA-Seq | 2020-02-15 | [MN996530](https://www.ncbi.nlm.nih.gov/nuccore/MN996530.1) | Low coverage, sample is mostly human DNA (known issue) | Y |
