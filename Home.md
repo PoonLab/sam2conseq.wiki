@@ -8,7 +8,8 @@ Validation experiments:
 | SRR10971381 | RNA-Seq | 2020-01-27 | [MN908947](https://www.ncbi.nlm.nih.gov/nuccore/MN908947) | published sequence has 7 nt reported as `?` by sam2conseq (6193 `A`, 6592 `A`, 7030 `T`, 29864 `G`, 29867 `T`, 29868 `G`, 29870 `C`) and an extra 3' `?` |  |
 | SRR11241254 | RNA-Seq | 2020-03-04 | [MT163716.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163716.1) or EPI_ISL_413025 | MT163716: 3 nt diff, poly-A tail absent (see #7); EPI_ISL_413025: same issues as MT163716, plus a large deletion | Y |
 | SRR11241255 | RNA-Seq | 2020-03-04 | [MT163717.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163717.1) | 3 nt differences (29861 `A->T`, 29862 `A->G`, 29864 `A->C`), extra `?` on 3' end. | [Y](https://github.com/PoonLab/sam2conseq/issues/14) |
-| SRR11247075 | RNA-Seq | 2020-03-05 | [MT163721.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163721.1) |  |  |
+| SRR11247075 | RNA-Seq | 2020-03-05 | [MT163721.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163721.1) | Stretches of N’s and covid seqs between 0-578; Poly-A tail differences 29851 A->N 29852 A->N  29855 A->T 29856 A->G 29858 A->C; Generically low coverage throughout (n<50) except positions 29870-29903; otherwise same 
+ |  |
 | SRR11247076 | RNA-Seq | 2020-03-05 | [MT163720.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163720.1) |  |  |
 | SRR11247077 | RNA-Seq | 2020-03-05 | [MT163719.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163719.1) |Published consensus seq missing characters 0-578 Sam2conseq start of Poly-A-Tail has “GAATGA”, similar to reference (NC_045512) 29864 A->G 29867 A->T 29868 A->G 29870 A->C  |  |
 | SRR11247078 | RNA-Seq | 2020-03-05 | [MT163718.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163718.1) |  |  |
