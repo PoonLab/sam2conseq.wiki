@@ -10,12 +10,7 @@ Validation experiments:
 | SRR11241255 | RNA-Seq | 2020-03-04 | [MT163717.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163717.1) | 3 nt differences (29861 `A->T`, 29862 `A->G`, 29864 `A->C`), extra `?` on 3' end. | [Y](https://github.com/PoonLab/sam2conseq/issues/14) |
 | SRR11247075 | RNA-Seq | 2020-03-05 | [MT163721.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163721.1) |  |  |
 | SRR11247076 | RNA-Seq | 2020-03-05 | [MT163720.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163720.1) |  |  |
-| SRR11247077 | RNA-Seq | 2020-03-05 | [MT163719.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163719.1) |Published consensus seq missing characters 0-578 
-Sam2conseq start of Poly-A-Tail has “GAATGA”, similar to reference (NC_045512) 
-29864 A->G 
-29867 A->T 
-29868 A->G
-29870 A->C  |  |
+| SRR11247077 | RNA-Seq | 2020-03-05 | [MT163719.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163719.1) |Published consensus seq missing characters 0-578 Sam2conseq start of Poly-A-Tail has “GAATGA”, similar to reference (NC_045512) 29864 A->G 29867 A->T 29868 A->G 29870 A->C  |  |
 | SRR11247078 | RNA-Seq | 2020-03-05 | [MT163718.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163718.1) |  |  |
 | SRR11278090 | RNA-Seq | 2020-03-09 | EPI_ISL_413601 |  |  |
 | SRR11278091 | RNA-Seq | 2020-03-09 | EPI_ISL_413563 | Exact match except 3' end has extra "?" | Y |
