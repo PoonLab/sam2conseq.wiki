@@ -15,8 +15,8 @@ Validation experiments:
 | SRR11247078 | RNA-Seq | 2020-03-05 | [MT163718.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163718.1) | 5’ end some differences; T ->  A (1), T -> G (3), A -> G (4), T ->  A (5), T ->  A (6), S -> C (20); Depth <10, but no ambiguity. Grep for sequence preceding position 20 does show any ambiguity in raw fast file |  |
 | SRR11278090 | RNA-Seq | 2020-03-09 | EPI_ISL_413601 | Can't find the published consensus sequence |  |
 | SRR11278091 | RNA-Seq | 2020-03-09 | EPI_ISL_413563 | Exact match except 3' end has extra "?" | Y |
-| SRR11278092 | RNA-Seq | 2020-03-09 | EPI_ISL_413562 |  |  |
-| SRR11278164 | RNA-Seq | 2020-03-09 | EPI_ISL_413653 |  |  |
+| SRR11278092 | RNA-Seq | 2020-03-09 | EPI_ISL_413562 | Can't find the published consensus sequence |  |
+| SRR11278164 | RNA-Seq | 2020-03-09 | EPI_ISL_413653 | T->A (1), T->A (6); otherwise same |  |
 | SRR11278165 | RNA-Seq | 2020-03-09 | EPI_ISL_413652 |  |  |
 | SRR11278166 | RNA-Seq | 2020-03-09 | EPI_ISL_413651 |  |  |
 | SRR11278167 | RNA-Seq | 2020-03-09 | EPI_ISL_413650 |  |  |
