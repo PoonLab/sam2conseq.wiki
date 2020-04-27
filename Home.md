@@ -13,14 +13,14 @@ Validation experiments:
 | SRR11247076 | RNA-Seq | 2020-03-05 | [MT163720.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163720.1) | “TGAC” at position 29870-29874 present in sam2conseq and published sequence; published sequence missing nucleotides at positions 0-174; otherwise all same. Published consensus sequences for SRR11247075, SRR11247076 aren't reporting nucleotides with low (n<10) coverage |  |
 | SRR11247077 | RNA-Seq | 2020-03-05 | [MT163719.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163719.1) |Published consensus seq missing characters 0-578 Sam2conseq start of Poly-A-Tail has “GAATGA”, similar to reference (NC_045512) 29864 A->G 29867 A->T 29868 A->G 29870 A->C  |  |
 | SRR11247078 | RNA-Seq | 2020-03-05 | [MT163718.1](https://www.ncbi.nlm.nih.gov/nuccore/MT163718.1) | 5’ end some differences; T ->  A (1), T -> G (3), A -> G (4), T ->  A (5), T ->  A (6), S -> C (20); Depth <10, but no ambiguity. Grep for sequence preceding position 20 does show any ambiguity in raw fast file |  |
-| SRR11278090 | RNA-Seq | 2020-03-09 | EPI_ISL_413601 | Can't find the published consensus sequence |  |
+| SRR11278090 | RNA-Seq | 2020-03-09 | WA13-UW9 | Can't find the published consensus sequence |  |
 | SRR11278091 | RNA-Seq | 2020-03-09 | EPI_ISL_413563 | Exact match except 3' end has extra "?" | Y |
-| SRR11278092 | RNA-Seq | 2020-03-09 | EPI_ISL_413562 | Can't find the published consensus sequence |  |
-| SRR11278164 | RNA-Seq | 2020-03-09 | EPI_ISL_413653 | T->A (1), T->A (6); otherwise same |  |
-| SRR11278165 | RNA-Seq | 2020-03-09 | EPI_ISL_413652 |  |  |
-| SRR11278166 | RNA-Seq | 2020-03-09 | EPI_ISL_413651 |  |  |
-| SRR11278167 | RNA-Seq | 2020-03-09 | EPI_ISL_413650 |  |  |
-| SRR11278168 | RNA-Seq | 2020-03-09 | EPI_ISL_413649 |  |  |
+| SRR11278092 | RNA-Seq | 2020-03-09 | WA11-UW7 | Lots of sporadic "N's" in the sam2conseq. The highest frequency base for N's (in sam2conseq generated frequency csv) is the base called in the reported consensus sequence. Sam2conseq also reports more bases on the 5' end where the published consensus sequence has "?". |  |
+| SRR11278164 | RNA-Seq | 2020-03-09 | WA18-UW14 | T->A (1), T->A (6); otherwise same |  |
+| SRR11278165 | RNA-Seq | 2020-03-09 | WA17-UW13 | 5' end discrepancies, same as SRR11278092; 29860 A->G, 29863 G->A, 29866 A -> T, 29867 A ->G, 29869 A->C |  |
+| SRR11278166 | RNA-Seq | 2020-03-09 | WA16-UW12 |  |  |
+| SRR11278167 | RNA-Seq | 2020-03-09 | WA15-UW11 |  |  |
+| SRR11278168 | RNA-Seq | 2020-03-09 | WA14-UW10 |  |  |
 | SRR11140744 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
 | SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |  |
 | SRR11140748 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
