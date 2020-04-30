@@ -21,10 +21,10 @@ Validation experiments:
 | SRR11278166 | RNA-Seq | 2020-03-09 | WA16-UW12 | No differences |  |
 | SRR11278167 | RNA-Seq | 2020-03-09 | WA15-UW11 | sam2conseq missing an A at position 1; reported gap |  |
 | SRR11278168 | RNA-Seq | 2020-03-09 | WA14-UW10 | sam2conseq has 85 additional NT's at 5' end, more A's at 3' end. Differences at 3' end 29861 A->G, 29864 C->G, 29868 C->G  |  |
-| SRR11140744 | WGS | 2020-02-21 | EPI_ISL_408670 (WI1) | Conseq has longer polyA tail on 3' end  |  |
-| SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 |  Published has extra 3 A's at 3' end |  |
-| SRR11140748 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
-| SRR11140750 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
+| SRR11140744 | WGS | 2020-02-21 | EPI_ISL_408670 (2019-nCoV/USA-WI1/2020) | Conseq has longer polyA tail on 3' end  |  |
+| SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 (2019-nCoV/USA-WI1/2020)|  Published has extra 3 A's at 3' end |  |
+| SRR11140748 | WGS | 2020-02-21 | EPI_ISL_408670 (2019-nCoV/USA-WI1/2020)| Same sample as above |  |
+| SRR11140750 | WGS | 2020-02-21 | EPI_ISL_408670 (2019-nCoV/USA-WI1/2020)| Same sample as above |  |
 | SRR11092057 | RNA-Seq | 2020-02-15 | [MN996528.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996528.1) |  |  |
 | SRR11092058 | RNA-Seq | 2020-02-15 | [MN996527.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996527.1) |  |  |
 | SRR11092064 | RNA-Seq | 2020-02-15 | [MN996531.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996531.1) |  |  |
