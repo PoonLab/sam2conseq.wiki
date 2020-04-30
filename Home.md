@@ -25,15 +25,15 @@ Validation experiments:
 | SRR11140746 | WGS | 2020-02-21 | EPI_ISL_408670 (2019-nCoV/USA-WI1/2020)|  Published has extra 3 A's at 3' end |  |
 | SRR11140748 | WGS | 2020-02-21 | EPI_ISL_408670 (2019-nCoV/USA-WI1/2020)| Same sample as above |  |
 | SRR11140750 | WGS | 2020-02-21 | EPI_ISL_408670 (2019-nCoV/USA-WI1/2020)| Same sample as above |  |
-| SRR11092057 | RNA-Seq | 2020-02-15 | [MN996528.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996528.1) |  |  |
-| SRR11092058 | RNA-Seq | 2020-02-15 | [MN996527.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996527.1) |  |  |
-| SRR11092064 | RNA-Seq | 2020-02-15 | [MN996531.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996531.1) |  |  |
+| SRR11092057 | RNA-Seq | 2020-02-15 | [MN996528.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996528.1) | failure to map, BLASTed sequences, found human/eukaryotic sequences |  |
+| SRR11092058 | RNA-Seq | 2020-02-15 | [MN996527.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996527.1) | mix of human and synthetic DNA, failure to map |  |
+| SRR11092064 | RNA-Seq | 2020-02-15 | [MN996531.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996531.1) | mix of human and synthetic DNA, failure to map  |  |
 | SRR11085733 | RNA-Seq | 2020-02-13 | [MN611525](https://www.ncbi.nlm.nih.gov/nuccore/MN611525) | non-human, failure to map |  |
 | SRR11085736 | RNA-Seq | 2020-02-13 | [MN611522](https://www.ncbi.nlm.nih.gov/nuccore/MN611522) | non-human, failure to map |  |
 | SRR11085737 | RNA-Seq | 2020-02-13 | [MN611521](https://www.ncbi.nlm.nih.gov/nuccore/MN611521) | non-human, failure to map |  |
 | SRR11085738 | RNA-Seq | 2020-02-13 | [MN611520](https://www.ncbi.nlm.nih.gov/nuccore/MN611520) | non-human, failure to map |  |
 | SRR11085740 | RNA-Seq | 2020-02-13 | [MN611518](https://www.ncbi.nlm.nih.gov/nuccore/MN611518) | non-human, failure to map |  |
 | SRR11085741 | RNA-Seq | 2020-02-13 | [MN611517](https://www.ncbi.nlm.nih.gov/nuccore/MN611517) | non-human, failure to map |  |
-| SRR11085797 | RNA-Seq | 2020-02-13 | [MN996532.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996532.1) |  |  |
-| SRR11314339 | RNA-Seq | 2020-03-17 | [MT192765](https://www.ncbi.nlm.nih.gov/nuccore/MT192765.1) |  |  |
+| SRR11085797 | RNA-Seq | 2020-02-13 | [MN996532.1](https://www.ncbi.nlm.nih.gov/nuccore/MN996532.1) |  non-human, failure to map |  |
+| SRR11314339 | RNA-Seq | 2020-03-17 | [MT192765](https://www.ncbi.nlm.nih.gov/nuccore/MT192765.1) | 3' tail has  several has several N's|  |
 | SRR11092056 | RNA-Seq | 2020-02-15 | [MN996530](https://www.ncbi.nlm.nih.gov/nuccore/MN996530.1) | Low coverage, sample is mostly human DNA (known issue) | Y |
