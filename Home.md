@@ -18,7 +18,7 @@ Validation experiments:
 | SRR11278092 | RNA-Seq | 2020-03-09 | WA11-UW7 | Lots of sporadic "N's" in the sam2conseq. The highest frequency base for N's (in sam2conseq generated frequency csv) is the base called in the reported consensus sequence. Sam2conseq also reports more bases on the 5' end where the published consensus sequence has "?". |  |
 | SRR11278164 | RNA-Seq | 2020-03-09 | WA18-UW14 | T->A (1), T->A (6); otherwise same |  |
 | SRR11278165 | RNA-Seq | 2020-03-09 | WA17-UW13 | 5' end discrepancies, same as SRR11278092; 29860 A->G, 29863 G->A, 29866 A -> T, 29867 A ->G, 29869 A->C |  |
-| SRR11278166 | RNA-Seq | 2020-03-09 | WA16-UW12 |  |  |
+| SRR11278166 | RNA-Seq | 2020-03-09 | WA16-UW12 | No differences |  |
 | SRR11278167 | RNA-Seq | 2020-03-09 | WA15-UW11 | sam2conseq missing an A at position 1; reported gap |  |
 | SRR11278168 | RNA-Seq | 2020-03-09 | WA14-UW10 | sam2conseq has 85 additional NT's at 5' end, more A's at 3' end. Differences at 3' end 29861 A->G, 29864 C->G, 29868 C->G  |  |
 | SRR11140744 | WGS | 2020-02-21 | EPI_ISL_408670 |  |  |
